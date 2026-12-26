@@ -1,0 +1,14 @@
+
+
+streamlit
+python-dotenv
+requests
+pandas
+numpy
+scikit-learn
+sentence-transformers
+faiss-cpu
+google.genai
+SpeechRecognition
+gTTS
+pydub
